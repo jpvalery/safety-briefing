@@ -7,10 +7,28 @@ interface Props {
 
 const { locale } = Astro.props;
 const t = useTranslations(locale);
+
+// Followed links (no nofollow/noreferrer) so they pass link equity and referral data.
+const relatedLinks = [
+	{ href: "https://rentorbuyaplane.com", label: t.footer.rentOrBuyAPlane },
+	{ href: "https://trimcarbon.com", label: t.footer.trimCarbon },
+];
 ---
 
 <footer class="border-t-2 border-line bg-card py-8 print:py-1 print:text-[7pt]">
 	<div class="mx-auto max-w-7xl space-y-2 px-4 text-center sm:px-6 lg:px-8">
+		<ul class="flex flex-wrap justify-center gap-x-6 gap-y-2 pb-2 print:hidden">
+			{relatedLinks.map((link) => (
+				<li>
+					<a
+						href={link.href}
+						target="_blank"
+						rel="noopener"
+						class="font-semibold underline underline-offset-4 hover:text-accent"
+					>{link.label}</a>
+				</li>
+			))}
+		</ul>
 		<p>
 			{t.footer.license}{' '}
 			<a

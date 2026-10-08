@@ -58,6 +58,8 @@ export const de: Translation = {
 		content: "Haben Sie Fragen an Ihren Piloten?",
 	},
 	footer: {
+		rentOrBuyAPlane: "Flugzeug mieten oder kaufen?",
+		trimCarbon: "Kompensieren Sie die Emissionen Ihrer Flüge",
 		license:
 			"Lizenziert unter der MIT-Lizenz. Quellcode ansehen und beitragen auf",
 		disclaimer:

@@ -55,6 +55,8 @@ export const en = {
 		content: "Do you have any questions for your pilot?",
 	},
 	footer: {
+		rentOrBuyAPlane: "Renting or buying a plane?",
+		trimCarbon: "Compensate your flight emissions",
 		license: "Licensed under MIT License. View source and contribute on",
 		disclaimer:
 			"For educational purposes only. Provided as-is. Not a substitute for official flight instructions.",

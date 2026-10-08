@@ -58,6 +58,8 @@ export const it: Translation = {
 		content: "Hai domande per il tuo pilota?",
 	},
 	footer: {
+		rentOrBuyAPlane: "Noleggiare o comprare un aereo?",
+		trimCarbon: "Compensa le emissioni dei tuoi voli",
 		license: "Rilasciato con licenza MIT. Consulta il codice e contribuisci su",
 		disclaimer:
 			"Solo a scopo educativo. Fornito così com'è. Non sostituisce le istruzioni ufficiali di volo.",
