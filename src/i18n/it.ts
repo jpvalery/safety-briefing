@@ -58,6 +58,7 @@ export const it: Translation = {
 		content: "Hai domande per il tuo pilota?",
 	},
 	footer: {
+		clearMetar: "Decodifica METAR e TAF",
 		rentOrBuyAPlane: "Noleggiare o comprare un aereo?",
 		trimCarbon: "Compensa le emissioni dei tuoi voli",
 		license: "Rilasciato con licenza MIT. Consulta il codice e contribuisci su",

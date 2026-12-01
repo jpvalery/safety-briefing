@@ -58,6 +58,7 @@ export const de: Translation = {
 		content: "Haben Sie Fragen an Ihren Piloten?",
 	},
 	footer: {
+		clearMetar: "Entschlüsseln Sie METAR und TAF",
 		rentOrBuyAPlane: "Flugzeug mieten oder kaufen?",
 		trimCarbon: "Kompensieren Sie die Emissionen Ihrer Flüge",
 		license:

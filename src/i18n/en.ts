@@ -55,6 +55,7 @@ export const en = {
 		content: "Do you have any questions for your pilot?",
 	},
 	footer: {
+		clearMetar: "Decode METARs and TAFs",
 		rentOrBuyAPlane: "Renting or buying a plane?",
 		trimCarbon: "Compensate your flight emissions",
 		license: "Licensed under MIT License. View source and contribute on",

@@ -8,10 +8,24 @@ interface Props {
 const { locale } = Astro.props;
 const t = useTranslations(locale);
 
+// The languages each sister site publishes. Other locales link to its English home page.
+const clearMetarLocales: readonly string[] = ["fr"];
+const trimCarbonLocales: readonly string[] = ["fr", "de", "pt", "es", "it"];
+const localized = (site: string, locales: readonly string[]) =>
+	locales.includes(locale) ? `${site}/${locale}` : site;
+
 // Followed links (no nofollow/noreferrer) so they pass link equity and referral data.
+// Same order on every site: ClearMETAR, TrimCarbon, RentOrBuyAPlane, safety-briefing.com.
 const relatedLinks = [
+	{
+		href: localized("https://clearmetar.com", clearMetarLocales),
+		label: t.footer.clearMetar,
+	},
+	{
+		href: localized("https://trimcarbon.com", trimCarbonLocales),
+		label: t.footer.trimCarbon,
+	},
 	{ href: "https://rentorbuyaplane.com", label: t.footer.rentOrBuyAPlane },
-	{ href: "https://trimcarbon.com", label: t.footer.trimCarbon },
 ];
 ---
 
